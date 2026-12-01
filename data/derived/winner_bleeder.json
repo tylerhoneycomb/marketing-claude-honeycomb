@@ -1,22 +1,22 @@
 {
-  "computed_at": "2026-11-29T20:51:21.238280+00:00",
+  "computed_at": "2026-12-01T03:04:44.162550+00:00",
   "window_days": 7,
   "rows": [
     {
       "adset_id": "120253853872760631",
       "ad_id": "120253853872770631",
       "ad_name": "ifw_broad_typeform_oct21",
-      "spend": 115.31,
+      "spend": 22.69,
       "spend_share": 1.0,
-      "leads": 31,
-      "cpl": 3.72,
-      "cpl_vs_adset_avg": 1.0,
-      "cpl_vs_target": 0.233,
-      "ctr": 0.0459,
-      "ctr_vs_adset_avg": 1.0,
-      "peers_delivering": 1,
+      "leads": 5,
+      "cpl": 4.54,
+      "cpl_vs_adset_avg": null,
+      "cpl_vs_target": 0.284,
+      "ctr": 0.0491,
+      "ctr_vs_adset_avg": 0.0,
+      "peers_delivering": 0,
       "label": null,
-      "label_reason": "insufficient_peers"
+      "label_reason": "below_impression_floor"
     }
   ]
 }
