@@ -1,7 +1,7 @@
 {
-  "computed_at": "2026-11-24T23:15:34.833069+00:00",
-  "today": "2026-11-24",
-  "lockout_until": "2026-12-01T00:00:00+00:00",
+  "computed_at": "2026-12-02T11:58:17.964917+00:00",
+  "today": "2026-12-02",
+  "lockout_until": "2026-12-08T00:00:00+00:00",
   "affected_campaign_ids": [],
   "pool": {
     "freed_daily_cents": 0,
@@ -16,7 +16,7 @@
     "tolerance_weekly_dollars": 50.0,
     "knockdown_risk": false,
     "paused_saturating_verticals": [],
-    "increase_skip_reason": "no scalable/stable vertical has an ACTIVE campaign"
+    "increase_skip_reason": "no vertical classified scalable or stable"
   },
   "decreases": [],
   "increases": [],
