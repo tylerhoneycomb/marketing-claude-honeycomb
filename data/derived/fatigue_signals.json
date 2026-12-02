@@ -1,38 +1,5 @@
 {
-  "computed_at": "2026-12-01T03:04:44.162550+00:00",
+  "computed_at": "2026-12-02T11:15:48.114562+00:00",
   "window_days": 7,
-  "rows": [
-    {
-      "ad_id": "120253853872770631",
-      "ad_name": "ifw_broad_typeform_oct21",
-      "adset_id": "120253853872760631",
-      "adset_name": "broad_IFW_Q4_typeform_dynamic",
-      "adset_effective_status": "CAMPAIGN_PAUSED",
-      "campaign_id": "120253853872750631",
-      "campaign_name": "LEADS-IFW-Broad-Q4-2026-Typeform",
-      "creative_id": "2282339035880294",
-      "creative_thumbnail_url": "https://scontent-iad6-1.xx.fbcdn.net/v/t45.1600-4/856844603_10104895542535359_2282383563949146995_n.jpg?_nc_cat=106&ccb=1-7&_nc_ohc=ypP3D4WPT4AQ7kNvwH60Oh2&_nc_oc=AdpttRRIk0ep6kNN-WG2z8oBcjSVTSRYQeCcQ09UXA9S4HdLHgh31yednnPGJhvIMzc&_nc_zt=1&_nc_ht=scontent-iad6-1.xx&edm=ALfz3TcEAAAA&_nc_gid=Bwy43ynoe3AA_uqPnMFNew&_nc_tpa=Q5bMBQK4TKoVqC0QFHXxnpUhunwyDHCreEXIKNAfmqcoKiytJW_44TVijtyI-yJsHaK6DugDFHGX5J9s7Ac&stp=c0.5000x0.5000f_dst-emg0_p64x64_q75_tt6&ur=52f3c4&_nc_sid=58080a&oh=00_AQN_hSgD6lVFhFy25Pips1ucnerBF2BU6gjptlWP5_pmjA&oe=6AE00DE7",
-      "days_active": 1,
-      "total_impressions": 489,
-      "total_clicks": 24,
-      "total_spend": 22.69,
-      "total_leads": 5,
-      "total_prequal_decisions": 0,
-      "total_ic_conversions": 0,
-      "cpl": 4.54,
-      "cpl_inflation_pct": null,
-      "ctr_7d_rolling": 4.908,
-      "frequency_7d": 1.084,
-      "ctr_slope": 0.0,
-      "ctr_decline_pct": null,
-      "first_date": "2026-11-23",
-      "last_date": "2026-11-23",
-      "flags": [
-        "below_min_days_active",
-        "below_min_impressions"
-      ],
-      "severity": "ok",
-      "actionable": false
-    }
-  ]
+  "rows": []
 }

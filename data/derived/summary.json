@@ -1,23 +1,23 @@
 {
-  "computed_at": "2026-12-01T03:04:44.162550+00:00",
+  "computed_at": "2026-12-02T11:15:48.114562+00:00",
   "window_days": 7,
   "snapshot_dates": [
-    "2026-11-23",
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
-  "ad_count": 1,
-  "adset_count": 1,
-  "campaign_count": 1,
+  "ad_count": 0,
+  "adset_count": 0,
+  "campaign_count": 0,
   "fatigue_severity_counts": {
     "critical": 0,
     "warning": 0,
     "below_floor": 0,
-    "ok": 1
+    "ok": 0
   },
   "actionable_critical": [],
   "actionable_warning": [],
