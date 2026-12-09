@@ -1,7 +1,7 @@
 {
-  "computed_at": "2026-12-02T11:58:17.964917+00:00",
-  "today": "2026-12-02",
-  "lockout_until": "2026-12-08T00:00:00+00:00",
+  "computed_at": "2026-12-09T00:18:11.282367+00:00",
+  "today": "2026-12-09",
+  "lockout_until": "2026-12-15T00:00:00+00:00",
   "affected_campaign_ids": [],
   "pool": {
     "freed_daily_cents": 0,

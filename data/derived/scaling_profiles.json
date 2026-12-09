@@ -1,7 +1,7 @@
 {
-  "computed_at": "2026-12-02T11:58:16.376520+00:00",
-  "today": "2026-12-02",
-  "previous_tuesday": "2026-12-01",
+  "computed_at": "2026-12-09T00:18:10.070187+00:00",
+  "today": "2026-12-09",
+  "previous_tuesday": "2026-12-08",
   "elasticity_window_weeks": 12,
   "benchmarks": {
     "max_weekly_total_change_pct": 0.12,
@@ -27,12 +27,12 @@
     "target_weekly_spend": 9000.0,
     "weekly_spend_tolerance": 50.0,
     "tolerance_headroom_daily_cents": 714,
-    "total_leads": 1424,
-    "total_spend": 13105.02,
-    "cpl": 9.2,
-    "median_cpl": 11.4,
+    "total_leads": 1252,
+    "total_spend": 10998.27,
+    "cpl": 8.78,
+    "median_cpl": 11.41,
     "total_ic_conversions": 1,
-    "median_cpicp": 4663.0,
+    "median_cpicp": 4026.55,
     "median_ic_rate": 0.0,
     "optimizer_cycles_this_week": 0
   },
@@ -75,29 +75,27 @@
       "classification": "insufficient",
       "new_audience_needed": false,
       "confidence": "insufficient",
-      "spend_share_pct": 24.91
+      "spend_share_pct": 29.69
     },
     "ifw-broad": {
-      "weeks_in_window": 2,
-      "weeks_with_conversions": 2,
-      "elasticity_r": 1.0,
-      "elasticity_n_weeks": 2,
+      "weeks_in_window": 1,
+      "weeks_with_conversions": 1,
+      "elasticity_r": null,
+      "elasticity_n_weeks": 1,
       "high_spend_cpl_degradation_pct": null,
-      "cpl": 11.28,
+      "cpl": 8.4,
       "ic_rate": 0.0,
       "cpicp": null,
-      "total_spend": 1940.58,
-      "total_conversions": 172,
+      "total_spend": 470.3,
+      "total_conversions": 56,
       "total_ic_conversions": 0,
-      "avg_frequency": 1.146,
+      "avg_frequency": 1.163,
       "frequency_trend": "flat",
       "cpm_trend": "flat",
       "frequency_series": [
-        1.141,
         1.163
       ],
       "cpm_series": [
-        44.07,
         43.22
       ],
       "campaign_ids": [
@@ -111,19 +109,19 @@
       "classification": "insufficient",
       "new_audience_needed": false,
       "confidence": "insufficient",
-      "spend_share_pct": 14.81
+      "spend_share_pct": 4.28
     },
     "leads-ifw-broad-q3-2026 - application lp": {
-      "weeks_in_window": 5,
-      "weeks_with_conversions": 5,
-      "elasticity_r": 0.6017,
-      "elasticity_n_weeks": 5,
-      "high_spend_cpl_degradation_pct": 0.0765,
-      "cpl": 11.4,
-      "ic_rate": 0.0024,
-      "cpicp": 4663.0,
-      "total_spend": 4663.0,
-      "total_conversions": 409,
+      "weeks_in_window": 4,
+      "weeks_with_conversions": 4,
+      "elasticity_r": 0.658,
+      "elasticity_n_weeks": 4,
+      "high_spend_cpl_degradation_pct": 0.0792,
+      "cpl": 11.41,
+      "ic_rate": 0.0028,
+      "cpicp": 4026.55,
+      "total_spend": 4026.55,
+      "total_conversions": 353,
       "total_ic_conversions": 1,
       "avg_frequency": 1.22,
       "frequency_trend": "flat",
@@ -151,10 +149,10 @@
       "classification": "insufficient",
       "new_audience_needed": false,
       "confidence": "insufficient",
-      "spend_share_pct": 35.58
+      "spend_share_pct": 36.61
     },
     "broad": {
-      "weeks_in_window": 5,
+      "weeks_in_window": 4,
       "weeks_with_conversions": 3,
       "elasticity_r": -0.7402,
       "elasticity_n_weeks": 3,
@@ -162,7 +160,7 @@
       "cpl": 19.52,
       "ic_rate": 0.0,
       "cpicp": null,
-      "total_spend": 2557.11,
+      "total_spend": 2557.09,
       "total_conversions": 131,
       "total_ic_conversions": 0,
       "avg_frequency": 1.167,
@@ -181,9 +179,9 @@
         103.21
       ],
       "campaign_ids": [
-        "120252841681010631",
+        "120249802543740631",
         "120253584584130631",
-        "120249802543740631"
+        "120252841681010631"
       ],
       "campaign_names": [
         "ICD-Broad-Q2-2026",
@@ -195,7 +193,7 @@
       "classification": "insufficient",
       "new_audience_needed": false,
       "confidence": "insufficient",
-      "spend_share_pct": 19.51
+      "spend_share_pct": 23.25
     },
     "leads-ifw-broad-q4-2026 - typeform test": {
       "weeks_in_window": 2,
@@ -231,7 +229,7 @@
       "classification": "insufficient",
       "new_audience_needed": false,
       "confidence": "insufficient",
-      "spend_share_pct": 5.18
+      "spend_share_pct": 6.18
     }
   },
   "campaigns": {
