@@ -1,6 +1,6 @@
 {
-  "computed_at": "2026-12-16T06:46:51.470988+00:00",
-  "today": "2026-12-16",
+  "computed_at": "2026-12-22T20:00:27.887882+00:00",
+  "today": "2026-12-22",
   "previous_tuesday": "2026-12-15",
   "elasticity_window_weeks": 12,
   "benchmarks": {
@@ -27,12 +27,12 @@
     "target_weekly_spend": 9000.0,
     "weekly_spend_tolerance": 50.0,
     "tolerance_headroom_daily_cents": 714,
-    "total_leads": 1077,
-    "total_spend": 9379.48,
-    "cpl": 8.71,
-    "median_cpl": 15.91,
-    "total_ic_conversions": 1,
-    "median_cpicp": 2878.06,
+    "total_leads": 949,
+    "total_spend": 7419.91,
+    "cpl": 7.82,
+    "median_cpl": 14.65,
+    "total_ic_conversions": 0,
+    "median_cpicp": null,
     "median_ic_rate": 0.0,
     "optimizer_cycles_this_week": 0
   },
@@ -75,30 +75,28 @@
       "classification": "insufficient",
       "new_audience_needed": false,
       "confidence": "insufficient",
-      "spend_share_pct": 34.81
+      "spend_share_pct": 44.0
     },
     "leads-ifw-broad-q3-2026 - application lp": {
-      "weeks_in_window": 3,
-      "weeks_with_conversions": 3,
-      "elasticity_r": 0.9524,
-      "elasticity_n_weeks": 3,
+      "weeks_in_window": 2,
+      "weeks_with_conversions": 2,
+      "elasticity_r": 1.0,
+      "elasticity_n_weeks": 2,
       "high_spend_cpl_degradation_pct": null,
-      "cpl": 12.3,
-      "ic_rate": 0.0043,
-      "cpicp": 2878.06,
-      "total_spend": 2878.06,
-      "total_conversions": 234,
-      "total_ic_conversions": 1,
-      "avg_frequency": 1.227,
+      "cpl": 11.07,
+      "ic_rate": 0.0,
+      "cpicp": null,
+      "total_spend": 1306.55,
+      "total_conversions": 118,
+      "total_ic_conversions": 0,
+      "avg_frequency": 1.211,
       "frequency_trend": "flat",
-      "cpm_trend": "flat",
+      "cpm_trend": "falling",
       "frequency_series": [
-        1.239,
         1.208,
         1.222
       ],
       "cpm_series": [
-        47.57,
         53.89,
         50.96
       ],
@@ -113,31 +111,29 @@
       "classification": "insufficient",
       "new_audience_needed": false,
       "confidence": "insufficient",
-      "spend_share_pct": 30.68
+      "spend_share_pct": 17.61
     },
     "broad": {
-      "weeks_in_window": 4,
-      "weeks_with_conversions": 3,
-      "elasticity_r": -0.7402,
-      "elasticity_n_weeks": 3,
+      "weeks_in_window": 3,
+      "weeks_with_conversions": 2,
+      "elasticity_r": 1.0,
+      "elasticity_n_weeks": 2,
       "high_spend_cpl_degradation_pct": null,
-      "cpl": 19.52,
+      "cpl": 18.23,
       "ic_rate": 0.0,
       "cpicp": null,
-      "total_spend": 2557.09,
-      "total_conversions": 131,
+      "total_spend": 2169.03,
+      "total_conversions": 119,
       "total_ic_conversions": 0,
-      "avg_frequency": 1.167,
+      "avg_frequency": 1.156,
       "frequency_trend": "flat",
       "cpm_trend": "rising",
       "frequency_series": [
-        1.227,
         1.164,
         1.151,
         1.092
       ],
       "cpm_series": [
-        53.95,
         49.17,
         66.39,
         103.21
@@ -157,7 +153,7 @@
       "classification": "insufficient",
       "new_audience_needed": false,
       "confidence": "insufficient",
-      "spend_share_pct": 27.26
+      "spend_share_pct": 29.23
     },
     "leads-ifw-broad-q4-2026 - typeform test": {
       "weeks_in_window": 2,
@@ -193,7 +189,7 @@
       "classification": "insufficient",
       "new_audience_needed": false,
       "confidence": "insufficient",
-      "spend_share_pct": 7.24
+      "spend_share_pct": 9.16
     }
   },
   "campaigns": {
